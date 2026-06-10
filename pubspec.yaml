@@ -1,0 +1,35 @@
+name: deber_8
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - images/lake.jpg
+    - images/machu_picchu.jpg
+    - images/torres_paine.jpg
+    - images/galapagos.jpg
+    - images/iguazu.jpg
+    - images/uyuni.jpg
+    - images/cartagena.jpg
+    - images/rio_de_janeiro.jpg
+    - images/valle_sagrado.jpg
+    - images/perito_moreno.jpg
+    - images/ciudad_de_mexico.jpg
